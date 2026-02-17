@@ -1,0 +1,24 @@
+// Alternate Capitalization
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main()
+{
+string str, to_up, to_low;
+str = "abcdef";
+for (int i=0;i<str.length();i++) {
+if (i%2==0) {
+to_up += toupper(str[i]);
+to_low += (str[i]);}
+else {
+to_up += str[i];
+to_low += toupper(str[i]);}
+}
+
+cout << "to_up: " << to_up << endl;
+cout << "to_low: " << to_low << endl;
+
+
+    return 0;
+}

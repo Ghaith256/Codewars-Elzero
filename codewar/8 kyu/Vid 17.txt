@@ -1,0 +1,45 @@
+#include <iostream>
+#include <vector>
+#include <algorithm>
+using namespace std;
+
+int main()
+{
+/*Sum of differences in array
+vector <int> nums = {-17,17};
+sort(nums.rbegin(), nums.rend());
+int result =0;
+for (int i=0; i< nums.size()-1; i++)
+{
+    result += nums.at(i) - nums.at(i+1);
+}
+cout << result;*/
+
+/*Grasshopper - Messi goals function
+int champ1,champ2,champ3;
+cin >> champ1 >> champ2 >> champ3;
+int total = champ1+champ2+champ3;
+cout << total;*/
+
+/*Get Planet Name By ID
+int num;
+cin >> num;
+switch(num)
+case 1:
+{
+    cout << "Mercury";
+    break;
+}
+case 2:
+{
+    cout << "Venus";
+    break;
+}
+case 3:
+{
+    cout << "Earth";
+    break;
+}*/
+
+    return 0;
+}

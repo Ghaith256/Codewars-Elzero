@@ -1,0 +1,20 @@
+//  Fill The Hard Disk Drive
+#include <iostream>
+#include <vector>
+using namespace std;
+
+int main()
+{
+vector <int> list = {1,2,3,4}; // try 250.
+int HDD, counter=0, result=0;
+cin >> HDD;
+int i;
+for (i=0; i<list.size();i++) {
+    result += list.at(i);
+    if (!(result<HDD)) 
+    break;
+}
+cout << i;
+
+    return 0;
+}

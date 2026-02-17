@@ -1,0 +1,29 @@
+#include <iostream>
+#include <vector>
+#include <string>
+using namespace std;
+
+int main()
+{
+int even=0, odd=0;
+vector<int> nums = {'0','1','2','3','a','b'};
+
+for (int i=0; i < nums.size(); i++) {
+    if (isdigit(nums.at(i))) 
+    {
+    
+    if (stoi(nums.at(i))%2 == 0)
+    even++;
+    else if (stoi(nums.at(i))%2 != 0)
+    odd++;
+    }
+    else 
+    continue;
+}
+int sum;
+sum = even - odd;
+cout << sum;
+
+
+    return 0;
+}

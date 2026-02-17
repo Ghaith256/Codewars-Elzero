@@ -1,0 +1,48 @@
+#include <iostream>
+#include <vector>
+using namespace std;
+
+int main()
+{
+
+/*Counting sheep...
+int tot=0;
+vector<bool>fun = {true,true,true,false,false,true,false,false,true,false} ;
+for (int i=0; i<=fun.size(); i++)
+{
+    if (fun[i] == true)
+    {
+        tot++;
+    }
+}
+cout << tot;
+    return 0;
+}*/
+/*Square(n) Sum
+int num[3]={1,2,3};
+int sum =0;
+for (int i=0; i<3;i++)
+{
+    sum += num[i]*num[i];
+}
+cout << sum;*/
+
+/*Count Odd Numbers below n
+int num;
+cin >> num;
+cout << "The ODD Numbers Are " << num/2;
+//ANOTHER SOLN.
+int num;
+int odd=0;
+cin >> num;
+for (int i=0; i<=num;i++)
+{
+    if (i%2!=0)
+    {
+        odd++;
+    }
+}
+cout << odd;*/
+
+return 0;
+}

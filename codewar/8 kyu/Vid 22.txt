@@ -1,0 +1,38 @@
+#include <iostream>
+#include <string>
+#include <vector>
+#include <algorithm>
+using namespace std;
+
+int main()
+{
+/*Sort And Star (err)
+vector <string> s = {"one","two","three"};
+sort(s.begin(), s.end());
+string one = "are";
+for (int i=1; i<=3; i+=2)
+{
+    cout << one.insert(i,"**");
+}*/
+
+/*Reversed Sequence
+int n;
+cin >> n;
+for (int i=n;i>=1;i--)
+{
+    cout << i << endl;
+}*/
+
+/*L1: Set Alarm
+bool employed;
+bool vac;
+cin >> employed >> vac;
+if ( employed == true && vac == false)
+{
+    cout << true;
+}
+else
+cout << false;*/
+
+    return 0;
+}

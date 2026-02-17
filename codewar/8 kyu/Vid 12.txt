@@ -1,0 +1,55 @@
+#include iostream
+#include utility
+using namespace std;
+
+int main()
+{
+Swap Values
+int x=5;
+int y=10;
+int temp;
+cout  x  t  y;
+temp=x;temp=5
+x=y;x=10
+y=temp;y=5
+cout  x  t  y;
+Another Soln.
+int x=5;
+int y=10;
+cout  x  t  y endl;
+swap(x,y);
+cout  x  t  y endl;
+
+
+Drink about
+int age;
+cin  age;
+if (age14)
+{
+    cout  Drink Toddy;
+}
+else if (age18)
+{
+    cout  Drink Coke;
+}
+else if (age21)
+{
+    cout  Drink Beer;
+}
+else
+cout  Drink Whisky;
+
+
+Is he gonna survive
+int DragonNum;
+int BulletNum;
+cin  DragonNum  BulletNum;
+if (DragonNum2BulletNum)
+{
+    cout  false;
+}
+else 
+cout  true;
+
+return 0;
+}

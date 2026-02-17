@@ -1,0 +1,46 @@
+#include <iostream>
+#include <string>
+#include <vector>
+#include <algorithm>
+using namespace std;
+
+int main ()
+{
+/*My Head Is At The Wrong End!
+vector<string>str = {"tail","body","head"};
+reverse(str.begin(), str.end());
+cout << str.at(0); */   
+    
+/*Gravity Flip
+char letter;
+vector<int>nums ={2,51,4,19,13};
+cin >> letter;
+if ( letter == 'R' )
+{
+    sort (nums.begin(),nums.end());
+}
+else if ( letter == 'L' )
+{
+    reverse (nums.begin(),nums.end());
+}*/
+    
+/*Collatz Conjecture (3n+1)
+int num;
+int counter=0;
+cin >> num;
+while ( num != 1 )
+{
+    if (num%2==0)
+    {
+        num = num / 2;
+    }
+    else if (num%2!=0)
+    {
+        num = 3*num +1;
+    }
+    counter++;
+}
+    cout << counter;*/
+    
+    return 0;
+}

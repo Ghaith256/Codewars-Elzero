@@ -1,0 +1,41 @@
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main()
+{
+/*Abbreviate a Two Word Name
+string name;
+getline (cin, name);
+string capital;
+capital = toupper(name[0]);
+capital += ".";
+capital += toupper(name[name.find(" ")+1]);
+cout << capital;*/
+
+/*MakeUpperCase
+string str;
+cin >> str;
+string result = "";
+for (int i=0;i<=str.length();i++)
+{
+    result += toupper(str[i]);
+}
+cout << result;*/
+
+/*You only need one - Beginner
+int num;
+int nums[] = {10,20,30,40,50};
+cin >> num;
+for (int i=0; i< 5; i++) {
+if (nums[i] == num)
+{
+    return true;
+}
+else 
+return false;
+}
+*/
+
+    return 0;
+}

@@ -1,0 +1,56 @@
+#include <iostream>
+#include <string>
+#include <vector>
+#include <cmath>
+using namespace std;
+
+int main()
+{
+/*Convert A String To An Array
+vector<string>result;
+string str ="Ghaith Khaled Alawneh";
+string newstr ="";
+for (int i=0; i<str.length();i++)
+{
+    if (str[i]!=' ')
+    {
+        newstr += str[i];
+    }
+    else 
+    {
+        result.push_back(newstr);
+        newstr.clear();
+    }
+}
+    result.push_back(newstr);
+cout << result.at(0);*/
+
+/*Is It Even?
+float n;
+cin >> n;
+if (fmod(n,2)==0)
+{
+    cout << true;
+}
+else
+cout << false;*/
+
+/*How Good Are You Really?
+vector<int>classPoints = {10,20,30,40,50,60,70,80,90,100};
+int YourPoint;
+int result =0;
+cin >> YourPoint;
+for (int i=0; i < classPoints.size();i++)
+{
+    result += classPoints.at(i);
+}
+int avg = result/classPoints.size();
+if ( YourPoint >= avg)
+{
+    cout << true;
+}
+else
+cout << false;*/
+
+    return 0;
+}

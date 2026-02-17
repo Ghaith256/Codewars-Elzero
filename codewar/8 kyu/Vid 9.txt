@@ -1,0 +1,54 @@
+#include <iostream>
+#include <string>
+using namespace std;
+
+int fun(char op, int n1, int n2) // Basic Mathematical Operations
+{
+    switch (op)
+    {
+        case '+':
+        {
+            return n1+n2;
+            break;
+        }
+        case '-':
+        {
+            return n1-n2;
+        }
+        case '*':
+        {
+            return n1*n2;
+        }
+        case '/':
+        {
+            return n1/n2;
+        }
+    }
+}
+
+
+int main() {
+/* Will you make it?
+int gal;
+int miles = 25*gal;
+int reqmiles;
+cin >> miles >> reqmiles;
+cout << (reqmiles < miles ? "True":"False");
+*/
+/*Is the string uppercase?
+string str;
+cin >> str;
+for(int i=0; i<=str.size();i++)
+{
+if (isupper(str[i]) )
+{
+    cout << "true";
+    break;
+}
+else
+cout << "false";
+break;
+}
+*/
+   return 0;
+}

@@ -1,0 +1,16 @@
+// Sum Of A Sequence
+#include <iostream>
+#include <string>
+using namespace std ;
+
+int main()
+{
+int begin,end,step;
+cin >> begin >> end >> step;
+int i;
+int result = 0;
+for ( i=begin;i<=end;i+=step) 
+result += i;
+cout << result << endl;
+	return 0;
+}

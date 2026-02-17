@@ -1,0 +1,43 @@
+#include <iostream>
+#include <vector>
+#include <algorithm>
+#include <string>
+using namespace std;
+
+int main()
+{
+/*Count The Monkeys
+vector<int>count = {};
+int N;
+cin >> N;
+for (int i=1;i<=N;i++)
+{
+count.push_back(i);
+}
+*/
+
+/*Sum The Strings
+string input1,input2;
+cin >> input1 >> input2;
+int n1 = stoi(input1);
+int n2 = stoi(input2);
+int sum = n1 + n2;
+if (input1 == " " && input1 =="")
+{
+    input1 = "0";
+}
+else if (input2 == " " && input2 =="")
+{
+    input2 = "0";
+}
+else
+cout << sum;*/
+
+/*Parse Nice Int From Char Problem
+string num;
+cin >> num;
+int age = stoi(num);
+cout << age;*/
+
+    return 0;
+}

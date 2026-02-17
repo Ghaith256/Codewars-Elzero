@@ -1,0 +1,26 @@
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main()
+{
+/*Count By X
+int num;
+int N;
+cin >> num >> N;
+for (int i=num; i<=num*N;i+= num)
+{
+    cout << i << "\t";
+}*/
+
+/*Convert A Number To A String!
+int num;
+cin >> num;
+string str = to_string(num);
+cout << str;*/
+
+// the third problem is to correct the errs
+
+
+    return 0;
+}

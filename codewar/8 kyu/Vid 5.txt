@@ -1,0 +1,32 @@
+#include <iostream>
+using namespace std;
+
+int main()
+{
+/* Find Maximum and Minimum Values of a List
+int arr[] = {10,20,70,30,15,12,8,99};
+int Min = arr[0];
+for ( int i=0; i<= arr.size; i++)
+{
+
+    if ( arr[i] < Min )
+    {
+        cout << "The Min Number Is " << arr[i];
+    }
+    else if( arr[i] > Min )
+{
+    cout << Min;
+    break;
+}
+} */
+
+/* Multiply
+int a;
+int b;
+cout << a*b;
+*/
+
+
+
+    return 0;
+}

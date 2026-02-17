@@ -1,0 +1,43 @@
+#include <iostream>
+#include <string>
+#include <vector>
+#include <algorithm>
+#include <cmath>
+using namespace std;
+
+int main ()
+{
+/*Transportation On Vacation
+int cost,day;
+cin >> day;
+cost = day*40;
+if (day>=7)
+{
+    cost = (day*40) - 50;
+}
+else if (day>=3)
+{
+    cost = (dey*40) - 20;
+}    
+cout << cost;*/
+
+// will back to it (err)
+
+/*Student's Final Grade
+int grade,projects;
+cin >> grade >> projects;
+if (grade>90 || projects > 10)
+{
+    cout << "100";
+}
+else if (grade>75 || projects >= 5)
+{
+    cout << "90";
+}
+else if (grade>50 || projects >= 2)
+{
+    cout << "75";
+}*/
+
+    return 0;
+}

@@ -1,0 +1,34 @@
+#include <iostream>
+#include <string>
+#include <vector>
+#include <algorithm>
+using namespace std;
+
+int main()
+{
+/*Sum Without Highest And Lowest Number
+int min = 0;
+int max = 0;
+int result = 0;
+vector<int>arr= {6,2,1,8,10}; 
+sort(arr.begin(),arr.end());
+for (int i=1; i<arr.size()-1; i++)
+{
+    result += arr[i];
+}
+cout << result;*/
+
+/*Grasshopper - Terminal Game Combat Function
+unsigned int health,damage,remain_health;
+cin >> health >> damage;
+remain_health = health - damage;
+cout << remain_health;*/
+
+/*Find The Smallest Integer In The Array
+vector<int>nums = {6,3,2,8,9,5,15,32};
+sort(nums.begin(), nums.end());
+cout << "Smallest num is " << nums.at(0);*/
+
+
+    return 0;
+}

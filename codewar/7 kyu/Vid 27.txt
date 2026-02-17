@@ -1,0 +1,20 @@
+// Reverse A Number
+#include <iostream>
+#include <string>
+#include <vector>
+using namespace std;
+
+int main()
+{
+int num; // 1 3 2 
+cin >> num;
+string strnum = to_string(num);
+string rev;
+https://www.onlinegdb.com/online_c++_compiler#tab-stdin
+for (int i=strnum.length(); i>=0;i--) {
+rev += strnum[i];
+    
+}
+cout << rev;
+    return 0;
+}

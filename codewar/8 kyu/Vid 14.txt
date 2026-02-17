@@ -1,0 +1,33 @@
+#include <iostream>
+#include <vector>
+using namespace std;
+
+int main()
+{
+/*get character from ASCII Value
+int num;
+cin >> num;
+cout << char(num);*/
+
+/*Get Nth Even Number
+int num;
+int N=-4;
+cin >> num;
+for (int i=0; i<=num; i++)
+{
+    N = N+2;
+}
+cout << N;*/
+/* What Is Between? (ERR)
+int Ni;
+int Nf;
+cin >> Ni >> Nf;
+vector<int>nums;
+for ( int i=Ni; i <=Nf;i++)
+{
+    nums.push_back(i);
+}
+cout << nums;
+*/
+    return 0;
+}

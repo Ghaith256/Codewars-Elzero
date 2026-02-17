@@ -1,0 +1,58 @@
+#include <iostream>
+#include <string>
+#include <vector>
+#include <algorithm>
+#include <cmath>
+using namespace std;
+
+int main ()
+{
+/*N-th Power
+int N;
+cin >> N;
+int arr[] = {1,2,3,4,5,6,7,8};
+int powered = arr[N];
+if (arr[N] < arr[0,1,2,3,4,5,6,7])
+{
+int result = powered*powered;  
+cout << result;
+}
+else cout << "-1";*/
+
+/*Grasshopper - Grade Book
+int M1,M2,M3;
+cin >> M1 >> M2 >> M3;
+int avg = (M1+M2+M3)/3;
+if ( 90 <=avg<= 100 )
+{
+    cout << 'A';
+}
+else if ( 80 <=avg<= 90 )
+{
+    cout << 'B';
+}
+else if ( 70 <=avg<= 80 )
+{
+    cout << 'C';
+}
+else if ( 60 <=avg<= 70 )
+{
+    cout << 'D';
+}
+else if ( 0 <=avg<= 60 )
+{
+    cout << 'F';
+}*/
+
+/*Beginner Series #1 School Paperwork
+int mates,sheets;
+cin >> mates >> sheets;
+int result = mates*sheets;
+if (mates<0 || sheets <0)
+{
+    cout << '0';
+}
+else cout << result;*/
+
+    return 0;
+}

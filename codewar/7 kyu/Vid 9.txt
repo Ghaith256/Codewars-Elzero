@@ -1,0 +1,28 @@
+//Even Numbers In An Array
+#include <iostream>
+#include <vector>
+#include <algorithm>
+using namespace std;
+
+int main()
+{
+vector<int> arr = {1,2,3,4,5,6,7,8,9};
+int counts; 
+cin >> counts;
+vector<int>updated_arr;
+sort(arr.rbegin(), arr.rend());
+for (int i=0; i < arr.size(); i++)
+{
+    if (arr.at(i) % 2 == 0)
+    {
+        updated_arr.push_back(arr.at(i));
+        counts--;
+        if (counts == 0)
+        break;
+    }
+}
+sort(updated_arr.begin(), updated_arr.end());
+
+
+return 0;
+}

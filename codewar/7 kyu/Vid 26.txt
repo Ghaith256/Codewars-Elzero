@@ -1,0 +1,21 @@
+// Digitize
+#include <iostream>
+#include <string>
+#include <vector>
+using namespace std;
+
+int main()
+{
+int num; // 1 3 2 
+vector<int> nums; // {1,3,2}
+cin >> num;
+string strnum = to_string(num);
+// cout << strnum[0];
+for (int i=0; i<strnum.length();i++) {
+    nums.push_back(strnum[i]);
+}
+for (int i=0; i<strnum.length();i++) {
+ cout << nums.at(i) << endl;
+}
+    return 0;
+}

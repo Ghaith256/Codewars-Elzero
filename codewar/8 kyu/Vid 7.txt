@@ -1,0 +1,53 @@
+#include <iostream>
+#include <cmath>
+#include <string>
+using namespace std;
+
+int main ()
+{
+/*Remove First and Last Character
+string str = "GhaithAlawneh";
+    string result ="";
+    for (int i=1;i<=11;i++)
+    {
+    result += str[i];
+    }
+cout << result;
+*/
+
+/*cin >> num;
+
+int num;
+string str;
+int counts;
+cout << "The Number Is ";
+cin >> num;
+cout << "The Text Is ";
+cin >> str;
+cout << "The Number of counts is ";
+cin >> counts;
+
+for (int i=1;i<=counts;i++)
+{
+   cout << "The Number Is " << num;
+   cout << "The Text Is " << str;
+}
+*/
+
+/*Remove String Spaces
+string str = "Elzero W eb School";
+string spc = " ";
+
+for ( int i=0; i<= str.length(); i++ )
+{
+   if (str[i] == ' ')
+   {
+       continue;
+   }
+   else
+   spc += str[i];
+}
+cout << spc;
+*/
+    return 0;
+}

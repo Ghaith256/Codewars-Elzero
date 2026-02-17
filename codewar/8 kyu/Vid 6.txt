@@ -1,0 +1,32 @@
+#include <iostream>
+#include <cmath>
+#include <string>
+using namespace std;
+
+int KeepHydrated (int hours)
+{
+    return floor(hours *0.5);
+}
+
+int main ()
+{
+/* Beginner - Reduce but Grow
+int arr[] = {1,2,3,4};
+int arrSize= sizeof(arr) /4;
+int sum=1;
+for (int i=0; i<=arrSize; i++)
+{
+    sum *= arr[i];
+}
+cout << sum;
+*/
+
+/* Convert a String to a Number!
+string num;
+cin >> num;
+int inNum= stoi(num);
+cout << inNum + 1;
+*/
+
+    return 0;
+}

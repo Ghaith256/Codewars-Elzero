@@ -1,0 +1,29 @@
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main()
+{
+int hour, min;
+cin >> hour >> min;
+string period;
+cin >> period;
+string result;
+
+if (period == "am" && hour == 12 )
+hour = 0;
+else if (period == "pm" && hour < 12)
+hour += 12;
+if (hour < 10)
+result += "0";
+result += to_string(hour);
+result += ":";
+
+if (min < 10)
+result += "0";
+result += to_string(min);
+
+cout << result;
+
+    return 0;
+}

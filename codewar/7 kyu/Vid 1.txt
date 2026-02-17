@@ -1,0 +1,23 @@
+#include <iostream>
+#include <vector>
+#include <algorithm>
+using namespace std;
+
+int main()
+{
+//Sum Of Array Singles
+
+vector<int> Nums = {4,5,7,5,4,8};
+int Sum = 0;
+
+for (int i=0; i< Nums.size(); i++) {
+    
+if ( count(Nums.begin(), Nums.end(), Nums.at(i)) == 1 ) 
+Sum += Nums.at(i);
+else
+continue;
+}
+cout << Sum << endl;
+
+    return 0;
+}

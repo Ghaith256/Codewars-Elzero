@@ -1,0 +1,19 @@
+//Count The Divisors Of A Number
+#include <iostream>
+using namespace std ;
+
+int main()
+{
+int num; // 4 
+cin >> num;
+int counter = 0;
+
+for (int i=1; i<=num;i++) {
+    if (num%i==0)
+    counter++;
+}
+cout << counter;
+
+
+	return 0;
+}

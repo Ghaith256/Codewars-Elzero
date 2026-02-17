@@ -1,0 +1,39 @@
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main()
+{
+/*All Star Code Challenge #18
+int counter=0;
+string str;
+char letter;
+cin >> str;
+cin >> letter;
+for (int i=0;i<=str.length();i++)
+{
+    if ( str[i] == letter)
+    {
+        counter = counter +1;
+    }
+}
+cout << counter;
+*/
+/*Beginner Series #2 Clock
+int sec;
+int min;
+int hours;
+cin >> sec >> min >> hours;
+int ms= sec*1000;
+int mmin= min*60*1000;
+int mh= hours *3600*1000;
+int mill= ms+mmin+mh;
+cout << mill;
+*/
+
+//altERnaTIng cAsE <=> ALTerNAtiNG CaSe
+
+
+
+    return 0;
+}

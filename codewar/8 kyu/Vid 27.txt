@@ -1,0 +1,39 @@
+#include <iostream>
+#include <string>
+#include <vector>
+#include <cmath>
+using namespace std;
+
+int main()
+{
+/*Twice As Old
+int dad,son;
+cin >> dad >> son;
+int doubleofSon = son*2;
+int final_result = dad - doubleofSon;
+cout << abs(final_result);*/
+
+/*DNA To RNA Conversion
+string DNA;
+cin >> DNA;
+for (int i=0; i<=str.length();i++)
+{
+    if (str[i] == 'T')
+    {
+        str[i] = 'U';
+    }
+}
+cout << DNA;*/
+
+/*Check For Factor
+int num,factor;
+cin >> num >> factor;
+if (num%factor == 0)
+{
+    cout << true;
+}
+else 
+cout << false;*/
+
+    return 0;
+}

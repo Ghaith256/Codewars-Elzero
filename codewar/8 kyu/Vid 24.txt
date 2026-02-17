@@ -1,0 +1,42 @@
+#include <iostream>
+#include <string>
+#include <vector>
+#include <algorithm>
+using namespace std;
+
+int main()
+{;
+/*Sum Of Positive
+int arr[]={2,3,-7,4,12,19,-12,12,-15,-11};
+int result = 0;
+for (int i=0; i<sizeof(arr)/4;i++)
+{
+    if (arr[i] > 0) 
+    {
+        result+= arr[i]; 
+    }
+}
+cout << result; // 52*/
+
+/*Volume Of A Cuboid
+double l,w,h;
+cin >> l >> w >> h;
+double Volume_Of_Cuboid = l*w*h;
+cout << Volume_Of_Cuboid;*/
+
+/*Get The Mean Of An Array
+int arr[]= {10,20,30,40,50,60,70,80,90,100};
+int arrSize = sizeof(arr)/4;
+int result = 0;
+int avg;
+for (int i=0; i<arrSize;i++)
+{
+    result += arr[i];
+}
+avg =result/arrSize;
+cout << avg;*/
+
+
+
+    return 0;
+}

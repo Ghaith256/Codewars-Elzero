@@ -1,0 +1,20 @@
+//  Simple String Reversal
+
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main()
+{
+string str, rev;
+str = "your code rocks";
+for (int i=str.length()-1;i>=0;i--) {
+    if (str[i] != ' ')
+    rev += str[i];
+    if (str[rev.length()] == ' ')
+    rev += ' ';
+}
+cout << rev;
+
+    return 0;
+}

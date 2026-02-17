@@ -1,0 +1,39 @@
+// Number Climber
+#include <iostream>
+#include <vector>
+using namespace std;
+
+int main()
+{
+int N, num;
+cin >> N;
+num = 0;
+vector<int> seq = {1};
+bool cond = true;
+if (num%2 != 0)
+{
+while (num < N)
+{
+    if (cond == true) {
+    num = seq.back() * 2 + 1;
+    }
+    else if (cond == false) 
+    num = seq.back() * 2;
+    seq.push_back(num);
+    cond = !cond;
+}
+}
+else
+while (num < N)
+{
+    if (cond == !true) {
+    num = seq.back() * 2 + 1;
+    }
+    else if (cond == !false) 
+    num = seq.back() * 2;
+    seq.push_back(num);
+    cond = !cond;
+}
+
+return 0;
+}

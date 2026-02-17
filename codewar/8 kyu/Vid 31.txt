@@ -1,0 +1,37 @@
+#include <iostream>
+#include <string>
+#include <vector>
+#include <algorithm>
+#include <cmath>
+using namespace std;
+
+int main ()
+{
+/*Count Of Positives / Sum Of Negatives
+vector<int>nums={1,2,3,4,5,6,7,8,9,10,-11,-12,-13,-14,-15};
+int sum =0;
+int counter =0;
+for (int i=0;i< nums.size();i++)
+{
+    if (nums.at(i) < 0)
+    {
+        sum += nums.at(i);
+    }
+    else
+    counter++;
+}    
+cout << sum << "\t" << counter;*/
+
+/*Expressions Matter
+int a,b,c;
+cin >> a >> b >> c;
+int maxval=max( a*(b+c),a*b*c,a+b*c,(a+b)*c,a+b+c);
+cout << maxval;*/
+
+/*Pythagorean Triple
+int a,b,c;
+cin >> a >> b >> c;
+pow(a,2) + pow(b,2) == pow(c,2) || pow(c,2) + pow(b,2) == pow(a,2) || pow(b,2) + pow(a,2) == pow(c,2);*/
+
+    return 0;
+}
